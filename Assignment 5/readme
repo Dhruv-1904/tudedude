@@ -1,2 +1,38 @@
- Python Practice Tasks
+
+
+## Task 1: Student Marks Using Dictionary
+
+### What this program does
+
+* Stores student names and their marks in a dictionary
+* Asks the user to enter a student name
+* Shows the marks if the name exists
+* Shows a message if the name is not found
+
+### Concept Used
+
+* Dictionary
+* if-else condition
+
+---
+
+## Task 2: List Slicing
+
+### What this program does
+
+* Creates a list of numbers from 1 to 10
+* Takes the first 5 numbers from the list
+* Reverses those 5 numbers
+* Prints both lists
+
+
+
+### Concept Used
+
+* List
+* List slicing
+
+---
+
+
 
