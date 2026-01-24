@@ -1,0 +1,81 @@
+# Python Practice Tasks
+
+This README explains two simple Python programs. These tasks help beginners understand **dictionaries** and **list slicing** in an easy way.
+
+---
+
+## Task 1: Student Marks Using Dictionary
+
+### What this program does
+
+* Stores student names and their marks in a dictionary
+* Asks the user to enter a student name
+* Shows the marks if the name exists
+* Shows a message if the name is not found
+
+### Code
+
+```python
+student_marks = {
+    "Rahul": 85,
+    "Amit": 90,
+    "Neha": 78,
+    "Priya": 88
+}
+
+name = input("Enter student name: ")
+
+if name in student_marks:
+    print("Marks:", student_marks[name])
+else:
+    print("Student not found")
+```
+
+### Concept Used
+
+* Dictionary
+* if-else condition
+
+---
+
+## Task 2: List Slicing
+
+### What this program does
+
+* Creates a list of numbers from 1 to 10
+* Takes the first 5 numbers from the list
+* Reverses those 5 numbers
+* Prints both lists
+
+### Code
+
+```python
+numbers = list(range(1, 11))
+
+first_five = numbers[:5]
+reversed_list = first_five[::-1]
+
+print("First five numbers:", first_five)
+print("Reversed list:", reversed_list)
+```
+
+### Concept Used
+
+* List
+* List slicing
+
+---
+
+## How to Run
+
+1. Install Python
+2. Save the code in a `.py` file
+3. Run the file using:
+
+   ```bash
+   python filename.py
+   ```
+
+---
+
+These programs are written for **basic practice** and easy understanding.
